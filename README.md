@@ -38,8 +38,10 @@ In 64-bit mode the bases of CS, DS, SS and ES are treated as zero, and the progr
 
 RIP increases by the length of each executed instruction (instructions have different lengths); jumps, calls and returns load a new address. `push rax` decreases RSP by 8 and `pop rax` increases it by 8.
 
-![RAX before and after](docs/screenshots/registers.png)
-![RIP, RSP, RFLAGS](docs/screenshots/special(2).png)
+<img width="1907" height="570" alt="registers" src="https://github.com/user-attachments/assets/2aa594fa-68c6-4318-bd50-5ffb9b2194fd" />
+
+<img width="1916" height="552" alt="special(2)" src="https://github.com/user-attachments/assets/7ceb496f-0b16-41a7-a0fb-c0ea2870d245" />
+
 
 ## C. Addressing Modes
 | Mode | Example | Operand / effective address |
@@ -57,7 +59,8 @@ In each instruction the first operand is the destination and the second is the s
 
 Effective address = base + index * scale + displacement. The base is the start of the array (RBX), the index selects an element (RCX), the scale is the element size (8 bytes for `dq`) and the displacement is a constant offset.
 
-![Memory access](docs/screenshots/memory.png)
+<img width="620" height="286" alt="memory" src="https://github.com/user-attachments/assets/cae09ed5-af0d-46a5-bc5c-47e86279b5ff" />
+
 
 ## D. Processor Flags
 - **ZF** is 1 when the result is zero.
@@ -91,7 +94,8 @@ Signed overflow (OF) concerns the signed interpretation; unsigned carry (CF) con
 - **XOR** gives 1 if the bits differ; bits 0, 1, 4 and 5 differ.
 - **NOT** inverts every bit of one operand. By design it does not affect any flags, while AND, OR and XOR clear CF and OF and set ZF and SF according to the result.
 
-![Bitwise results](docs/screenshots/bitwise.png)
+<img width="656" height="431" alt="bitwise" src="https://github.com/user-attachments/assets/1e5dbea6-e7b0-43e1-9140-1ec615ef967c" />
+
 
 ## F. Instructions to Compile and Run
 1. Install SASM. In Settings > Build choose the NASM assembler and x64 mode.
